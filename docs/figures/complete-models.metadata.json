@@ -1,0 +1,42 @@
+{
+  "snapshot_date": "2026-12-01",
+  "included_models": [
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-5.6-luna",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "claude-sonnet-5-5",
+    "claude-haiku-5-5"
+  ],
+  "criterion": "200 substantive responses for each of all_tools, tools_no_websearch and no_tools; reviewed nonnumeric claims count as responses, not automatically correct answers.",
+  "excluded_models": {
+    "gpt-6.1-terra": {
+      "all_tools": 200,
+      "tools_no_websearch": 200,
+      "no_tools": 194
+    },
+    "claude-fable-5-2": {
+      "all_tools": 200,
+      "tools_no_websearch": 200,
+      "no_tools": 185
+    },
+    "claude-opus-5-5": {
+      "all_tools": 195,
+      "tools_no_websearch": 190,
+      "no_tools": 95
+    }
+  },
+  "source_adjudicated_scores_sha256": "70009591fee742cb6524df52c996a929ea842320a8371d33d1a6b9008c3d7e24",
+  "csv_sha256": "5e98a5e90266d52ae3f22f7dcebf64053193f5582793d43545fa438287508e9c",
+  "limitations": [
+    "Draft answer key; Astra participated in authoring.",
+    "One question is flagged for author review; its original key and scores remain unchanged.",
+    "Sol 6.2 no-tools includes two reviewed nonnumeric claims, both uncredited against the draft key.",
+    "Original evaluations and authorized retries are pooled; wrong numeric answers were not retried.",
+    "The original OpenAI pilot used forked solver contexts; later evaluations used fresh native CLI sessions."
+  ]
+}
